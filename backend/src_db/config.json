@@ -1,0 +1,19 @@
+{
+    "name": "mysql-cdc-source",
+    "config": {
+        "connector.class": "io.debezium.connector.mysql.MySqlConnector",
+        "tasks.max": "1",
+        "database.hostname": "172.21.112.1",
+        "database.port": "3306",
+        "database.user": "flinkuser",
+        "database.password": "Admin",
+        "database.server.id": "184054",
+        "topic.prefix": "mysql-src",
+        "database.include.list": "scf_core",
+        "schema.history.internal.kafka.bootstrap.servers": "kafka:9092",
+        "schema.history.internal.kafka.topic": "schema-changes.pc-mysql",
+        "include.schema.changes": "false",
+        "decimal.handling.mode": "double",
+        "time.precision.mode": "connect"
+    }
+}
