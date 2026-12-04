@@ -1,0 +1,7 @@
+qdrant-storage/
+kafka-data/
+kafka-cluster-id/
+__pycache__/
+.venv/
+venv/
+.env
